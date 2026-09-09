@@ -75,6 +75,7 @@ CodeAlpha_CGPA_Calculator/
 ├── README.md
 │
 └── screenshots/
+    ├── code.png
     ├── input.png
     ├── output.png
     └── validation.png
